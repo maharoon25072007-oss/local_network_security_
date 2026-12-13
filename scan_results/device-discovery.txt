@@ -1,10 +1,10 @@
 # Nmap 7.991 scan initiated Sun Dec 13 05:28:17 2026 as: /usr/lib/nmap/nmap -sn -oN /home/kali/internship_task/scan_results/device-discovery.txt 10.180.54.0/24
-Nmap scan report for 10.180.54.7
+Nmap scan report for 10.180.54.x
 Host is up (0.00080s latency).
-MAC Address: 58:02:05:FA:6A:44 (AzureWave Technology)
+MAC Address: 58:02:05:FA:6A:xx (AzureWave Technology)
 Nmap scan report for 10.180.54.83
 Host is up (0.017s latency).
-MAC Address: 66:2E:8F:C6:92:20 (Unknown)
+MAC Address: 66:2E:8F:C6:xx:20 (Unknown)
 Nmap scan report for 10.180.54.30
 Host is up.
 # Nmap done at Sun Dec 13 05:28:20 2026 -- 256 IP addresses (3 hosts up) scanned in 3.05 seconds
