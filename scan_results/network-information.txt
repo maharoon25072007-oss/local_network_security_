@@ -11,7 +11,7 @@ lo               UNKNOWN        127.0.0.1/8 ::1/128
 eth0             UP             10.180.54.30/24 fe80::1957:c554:f489:bc93/64 
 
 Network routes:
-default via 10.180.54.83 dev eth0 proto dhcp src 10.180.54.30 metric 100 
+default via 10.180.54.xx dev eth0 proto dhcp src 10.180.54.30 metric 100 
 10.180.54.0/24 dev eth0 proto kernel scope link src 10.180.54.30 metric 100 
 
 Network manager:
