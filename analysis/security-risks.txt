@@ -1,0 +1,19 @@
+NETWORK SECURITY RISK REPORT
+
+1. SSH - TCP PORT 22
+Risk: Unauthorised login attempts.
+Prevention: Strong passwords and SSH key authentication.
+
+2. DNS - TCP PORT 53
+Risk: Unnecessary DNS exposure or misuse.
+Prevention: Restrict access and update DNS software.
+
+3. FILTERED PORTS
+Risk: Port status could not be determined.
+Prevention: Review firewall rules and network exposure.
+
+GENERAL RECOMMENDATIONS:
+- Enable firewall protection.
+- Keep services updated.
+- Disable unnecessary services.
+- Use strong authentication.

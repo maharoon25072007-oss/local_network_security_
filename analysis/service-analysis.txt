@@ -1,0 +1,40 @@
+LOCAL NETWORK SERVICE ANALYSIS
+
+DEVICE 1: KALI LINUX
+IP: 10.180.54.30
+
+Port: 22/tcp
+Service: SSH
+Version: OpenSSH 9.9p1 Debian 3
+
+Purpose:
+SSH provides secure remote login and administration.
+
+Security considerations:
+Weak passwords and outdated software can expose
+SSH services to unauthorised access.
+
+Prevention:
+Use strong authentication, SSH keys and updates.
+
+DEVICE 2: NETWORK GATEWAY
+IP: 10.180.54.83
+
+Port: 53/tcp
+Service: DNS
+Version: dnsmasq 2.51
+
+Purpose:
+DNS translates domain names into IP addresses.
+
+Security considerations:
+An unnecessarily exposed DNS service may be
+misused or targeted.
+
+Prevention:
+Restrict DNS access to trusted network devices
+and keep software updated.
+
+CONCLUSION:
+Two devices were examined for open TCP ports.
+SSH and DNS services were identified.

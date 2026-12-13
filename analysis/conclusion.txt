@@ -1,0 +1,20 @@
+CONCLUSION
+
+Nmap was used to perform local network discovery
+and TCP SYN port scanning.
+
+Three active devices were discovered.
+
+Kali Linux:
+IP: 10.180.54.30
+Open port: 22/tcp - SSH
+
+Network gateway:
+IP: 10.180.54.83
+Open port: 53/tcp - DNS
+
+Service detection identified OpenSSH and dnsmasq.
+
+This practical demonstrated network discovery,
+TCP SYN scanning, service identification and
+basic security risk analysis.

@@ -1,0 +1,28 @@
+LOCAL NETWORK SECURITY ASSESSMENT
+
+1. Objective
+To discover devices on a local network and
+identify open ports and running services.
+
+2. Tools Used
+- Kali Linux
+- Nmap
+- Linux Terminal
+
+3. Methodology
+Step 1: Checked Nmap installation.
+Step 2: Collected IP address information.
+Step 3: Identified the network range.
+Step 4: Performed network device discovery.
+Step 5: Performed TCP SYN scanning.
+Step 6: Detected service versions.
+Step 7: Analysed security risks.
+
+4. Results
+Three active hosts were discovered.
+SSH was identified on port 22.
+DNS was identified on port 53 of the gateway.
+
+5. Conclusion
+The assessment demonstrated basic network
+discovery, port scanning and service detection.

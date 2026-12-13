@@ -1,0 +1,10 @@
+# Nmap 7.991 scan initiated Sun Dec 13 05:30:47 2026 as: /usr/lib/nmap/nmap -sS -sV -oN /home/kali/internship_task/scan_results/gateway-scan.txt 10.180.54.83
+Nmap scan report for 10.180.54.83
+Host is up (0.0034s latency).
+Not shown: 999 closed tcp ports (reset)
+PORT   STATE SERVICE VERSION
+53/tcp open  domain  dnsmasq 2.51
+MAC Address: 66:2E:8F:C6:92:20 (Unknown)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sun Dec 13 05:30:55 2026 -- 1 IP address (1 host up) scanned in 7.88 seconds

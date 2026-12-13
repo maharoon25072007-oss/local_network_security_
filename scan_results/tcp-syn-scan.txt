@@ -1,0 +1,8 @@
+# Nmap 7.991 scan initiated Sun Dec 13 05:29:38 2026 as: /usr/lib/nmap/nmap -sS -oN /home/kali/internship_task/scan_results/tcp-syn-scan.txt 10.180.54.30
+Nmap scan report for 10.180.54.30
+Host is up (0.000063s latency).
+Not shown: 999 filtered tcp ports (no-response)
+PORT   STATE SERVICE
+22/tcp open  ssh
+
+# Nmap done at Sun Dec 13 05:29:43 2026 -- 1 IP address (1 host up) scanned in 4.90 seconds
