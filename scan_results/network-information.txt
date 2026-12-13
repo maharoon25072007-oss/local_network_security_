@@ -8,7 +8,7 @@ eth0             UP             08:00:27:6e:13:6e <BROADCAST,MULTICAST,UP,LOWER_
 
 IP addresses:
 lo               UNKNOWN        127.0.0.1/8 ::1/128 
-eth0             UP             10.180.54.30/24 fe80::1957:c554:f489:bc93/64 
+eth0             UP             10.180.54.xx/24 fe80::1957:c554:f489:bc93/64 
 
 Network routes:
 default via 10.180.54.xx dev eth0 proto dhcp src 10.180.54.30 metric 100 
